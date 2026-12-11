@@ -20,6 +20,11 @@ const appointmentSchema = new mongoose.Schema({
     reason: {
         type: String
     },
+    status: {
+
+        type: String,
+        default: "Pending"
+    }
     
 }, {
     timestamps: true
